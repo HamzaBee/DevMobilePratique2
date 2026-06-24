@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="net.youssfi.httpandroidapp">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="TP Dev Mobile 2"
+        android:roundIcon="@drawable/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DevMobile2">
+
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".Activite1MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Activite1SecondActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Activite1ThirdActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:label="Activité 2 : Météo"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
